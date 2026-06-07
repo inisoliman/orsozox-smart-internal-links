@@ -1,0 +1,445 @@
+.osl-wrap {
+    max-width: 1440px;
+}
+
+.osl-shell {
+    color: #172033;
+}
+
+.osl-hero,
+.osl-page-head {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 18px 0;
+    padding: 22px;
+}
+
+.osl-hero h1,
+.osl-page-head h1 {
+    font-size: 28px;
+    line-height: 1.25;
+    margin: 4px 0 8px;
+}
+
+.osl-hero p,
+.osl-page-head p {
+    color: #526173;
+    font-size: 14px;
+    margin: 0;
+    max-width: 760px;
+}
+
+.osl-kicker {
+    color: #2563eb !important;
+    font-size: 12px !important;
+    font-weight: 700;
+    letter-spacing: 0 !important;
+    margin: 0 !important;
+    text-transform: uppercase;
+}
+
+.osl-health-strip,
+.osl-head-actions,
+.osl-chip-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.osl-dot {
+    border-radius: 999px;
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+}
+
+.osl-dot.is-ok {
+    background: #16a34a;
+}
+
+.osl-dot.is-danger {
+    background: #dc2626;
+}
+
+.osl-badge,
+.osl-chip {
+    background: #eef4ff;
+    border: 1px solid #cfe0ff;
+    border-radius: 999px;
+    color: #1f4f9f;
+    display: inline-flex;
+    font-size: 12px;
+    font-weight: 700;
+    gap: 6px;
+    line-height: 1;
+    padding: 7px 10px;
+    white-space: nowrap;
+}
+
+.osl-chip.is-danger {
+    background: #fff1f2;
+    border-color: #fecdd3;
+    color: #be123c;
+}
+
+.osl-metric-grid,
+.osl-module-grid,
+.osl-two-column,
+.osl-mini-grid {
+    display: grid;
+    gap: 14px;
+}
+
+.osl-metric-grid {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.osl-module-grid,
+.osl-two-column {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    margin-top: 14px;
+}
+
+.osl-mini-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+.osl-metric-card,
+.osl-panel,
+.osl-mini-grid > div {
+    background: #ffffff;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+}
+
+.osl-metric-card {
+    padding: 16px;
+}
+
+.osl-metric-card span,
+.osl-mini-grid span,
+.osl-muted {
+    color: #64748b;
+}
+
+.osl-metric-card strong {
+    color: #0f172a;
+    display: block;
+    font-size: 28px;
+    line-height: 1.2;
+    margin-top: 6px;
+}
+
+.osl-panel {
+    margin: 16px 0;
+    padding: 16px;
+}
+
+.osl-panel-head,
+.osl-score-row,
+.osl-pagination,
+.osl-bulk-bar {
+    align-items: center;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+}
+
+.osl-panel h2 {
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+.osl-section-summary {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.osl-mini-grid > div {
+    padding: 14px;
+}
+
+.osl-mini-grid strong {
+    display: block;
+    font-size: 22px;
+}
+
+.osl-filter-bar,
+.osl-toolbar {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0;
+    padding: 12px;
+}
+
+.osl-filter-bar input[type="search"] {
+    min-width: min(360px, 100%);
+}
+
+.osl-filter-bar select,
+.osl-filter-bar input,
+.osl-filter-bar button {
+    min-height: 34px;
+}
+
+.osl-grid-form {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.osl-grid-form label,
+.osl-row-actions,
+.osl-title-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.osl-form-actions {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.osl-check {
+    align-items: center;
+    flex-direction: row !important;
+}
+
+.osl-table-wrap {
+    background: #ffffff;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.osl-data-table {
+    border: 0;
+    table-layout: fixed;
+}
+
+.osl-data-table th,
+.osl-data-table td {
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+
+.osl-data-table td a {
+    display: inline-block;
+    margin-top: 6px;
+}
+
+.osl-compare,
+.osl-graph-preview {
+    display: grid;
+    gap: 10px;
+}
+
+.osl-graph-preview > div {
+    border-bottom: 1px solid #edf2f7;
+    display: grid;
+    gap: 6px;
+    padding: 10px 0;
+}
+
+.osl-title-old {
+    color: #64748b;
+    margin-bottom: 8px;
+    text-decoration: line-through;
+}
+
+.osl-title-new {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.osl-bulk-bar,
+.osl-pagination {
+    background: #ffffff;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    margin: 12px 0;
+    padding: 12px;
+}
+
+.osl-empty {
+    color: #64748b;
+    padding: 18px;
+    text-align: center;
+}
+
+.osl-debug {
+    background: #111827;
+    border-radius: 6px;
+    color: #e5e7eb;
+    max-width: 100%;
+    overflow: auto;
+    padding: 12px;
+}
+
+.osl-progress {
+    background: #f8fafc;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    margin: 14px 0;
+    padding: 14px;
+}
+
+.osl-progress-top {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.osl-progress-track {
+    background: #e2e8f0;
+    border-radius: 999px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.osl-progress-bar {
+    background: #2563eb;
+    height: 100%;
+    transition: width 0.25s ease;
+}
+
+.osl-progress-status {
+    color: #526173;
+    margin: 10px 0 0;
+}
+
+.osl-progress-meta {
+    margin-top: 10px;
+}
+
+meter {
+    height: 12px;
+    width: 100%;
+}
+
+.osl-loading-form.is-loading {
+    opacity: 0.68;
+    pointer-events: none;
+}
+
+@media (max-width: 782px) {
+    .osl-hero,
+    .osl-page-head,
+    .osl-panel-head,
+    .osl-score-row,
+    .osl-pagination,
+    .osl-bulk-bar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .osl-filter-bar > *,
+    .osl-row-actions input,
+    .osl-row-actions button {
+        width: 100%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .admin-color-modern .osl-shell,
+    .admin-color-midnight .osl-shell {
+        color: #e5e7eb;
+    }
+
+    .admin-color-modern .osl-hero,
+    .admin-color-modern .osl-page-head,
+    .admin-color-modern .osl-panel,
+    .admin-color-modern .osl-metric-card,
+    .admin-color-modern .osl-filter-bar,
+    .admin-color-modern .osl-table-wrap,
+    .admin-color-modern .osl-bulk-bar,
+    .admin-color-modern .osl-pagination,
+    .admin-color-modern .osl-mini-grid > div,
+    .admin-color-midnight .osl-hero,
+    .admin-color-midnight .osl-page-head,
+    .admin-color-midnight .osl-panel,
+    .admin-color-midnight .osl-metric-card,
+    .admin-color-midnight .osl-filter-bar,
+    .admin-color-midnight .osl-table-wrap,
+    .admin-color-midnight .osl-bulk-bar,
+    .admin-color-midnight .osl-pagination,
+    .admin-color-midnight .osl-mini-grid > div {
+        background: #111827;
+        border-color: #334155;
+    }
+
+    .admin-color-modern .osl-shell h1,
+    .admin-color-modern .osl-shell h2,
+    .admin-color-modern .osl-shell h3,
+    .admin-color-modern .osl-grid-form label,
+    .admin-color-modern .osl-check,
+    .admin-color-modern .osl-panel-head,
+    .admin-color-modern .osl-section-summary,
+    .admin-color-modern .osl-mini-grid strong,
+    .admin-color-midnight .osl-shell h1,
+    .admin-color-midnight .osl-shell h2,
+    .admin-color-midnight .osl-shell h3,
+    .admin-color-midnight .osl-grid-form label,
+    .admin-color-midnight .osl-check,
+    .admin-color-midnight .osl-panel-head,
+    .admin-color-midnight .osl-section-summary,
+    .admin-color-midnight .osl-mini-grid strong {
+        color: #f8fafc;
+    }
+
+    .admin-color-modern .osl-page-head p,
+    .admin-color-modern .osl-muted,
+    .admin-color-modern .osl-metric-card span,
+    .admin-color-modern .osl-mini-grid span,
+    .admin-color-midnight .osl-page-head p,
+    .admin-color-midnight .osl-muted,
+    .admin-color-midnight .osl-metric-card span,
+    .admin-color-midnight .osl-mini-grid span {
+        color: #cbd5e1;
+    }
+
+    .admin-color-modern .osl-metric-card strong,
+    .admin-color-midnight .osl-metric-card strong {
+        color: #ffffff;
+    }
+
+    .admin-color-modern .osl-progress,
+    .admin-color-midnight .osl-progress {
+        background: #f8fafc;
+        color: #172033;
+    }
+
+    .admin-color-modern .osl-progress strong,
+    .admin-color-modern .osl-progress-status,
+    .admin-color-midnight .osl-progress strong,
+    .admin-color-midnight .osl-progress-status {
+        color: #172033;
+    }
+
+    .admin-color-modern .osl-grid-form input,
+    .admin-color-modern .osl-grid-form select,
+    .admin-color-modern .osl-grid-form textarea,
+    .admin-color-midnight .osl-grid-form input,
+    .admin-color-midnight .osl-grid-form select,
+    .admin-color-midnight .osl-grid-form textarea {
+        background: #ffffff;
+        border-color: #cbd5e1;
+        color: #0f172a;
+    }
+}
